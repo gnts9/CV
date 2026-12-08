@@ -8,6 +8,22 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+<style>
+    /* ===== Меню «Скачать» ===== */
+    .dl{position:relative;display:inline-block;margin:0 0 12px;font:600 13px/1.2 Manrope,Inter,system-ui,sans-serif}
+    .dl>button{display:inline-flex;align-items:center;gap:.45em;border:1px solid #ffffff2e;border-radius:999px;background:#07856b;color:#fff;padding:8px 16px;font:inherit;cursor:pointer;box-shadow:0 4px 14px #0006}
+    .dl>button:hover,.dl>button:focus-visible{background:#0aa083;outline:none}
+    .dl>button .caret{font-size:9px;opacity:.8;transition:transform .16s ease}
+    .dl:hover>button .caret,.dl.open>button .caret{transform:rotate(180deg)}
+    .dl-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:40;min-width:232px;margin:0;padding:6px;list-style:none;background:rgba(19,27,24,.97);-webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%);border:1px solid #ffffff26;border-radius:12px;box-shadow:0 18px 40px #0000008c;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .16s ease,transform .16s ease,visibility .16s}
+    .dl-menu::before{content:"";position:absolute;top:-5px;left:22px;width:9px;height:9px;background:rgba(19,27,24,.97);border-left:1px solid #ffffff26;border-top:1px solid #ffffff26;transform:rotate(45deg);border-radius:2px 0 0 0}
+    .dl:hover .dl-menu,.dl:focus-within .dl-menu,.dl.open .dl-menu{opacity:1;visibility:visible;transform:none}
+    .dl-menu a{display:block;padding:8px 10px;border-radius:8px;color:#eaf4f0;text-decoration:none;font-weight:600;font-size:12.5px;line-height:1.25}
+    .dl-menu a span{display:block;margin-top:2px;color:#9fb8ae;font-size:10.5px;font-weight:500;letter-spacing:.2px}
+    .dl-menu a:hover,.dl-menu a:focus-visible{background:rgba(7,133,107,.92);color:#fff;outline:none}
+    .dl-menu a:hover span{color:#d9f2e9}
+    .dl-menu li+li{margin-top:2px}
+</style>
 </head>
 
 <body lang="ru">
@@ -16,10 +32,14 @@
 
         <!-- ===== ЛЕВАЯ КОЛОНКА ===== -->
         <aside class="left-sidebar">
-            <a href="Gants_Anastasia_CV.pdf" download="Gants_Anastasia_CV.pdf"
-   style="display:block;width:max-content;margin:0 0 12px;padding:8px 16px;
-          border-radius:999px;background:#07856b;color:#fff;text-decoration:none;
-          font:600 13px/1.2 Manrope,Inter,system-ui,sans-serif">↓ Скачать PDF</a>
+            <div class="dl">
+                <button type="button" aria-haspopup="true" aria-expanded="false">↓ Скачать <span class="caret" aria-hidden="true">▾</span></button>
+                <ul class="dl-menu">
+                    <li><a href="Gants_Anastasia_CV.pdf" download="Gants_Anastasia_CV.pdf">Текущая версия<span>PDF · 473 КБ · как на сайте</span></a></li>
+                    <li><a href="Gants_Anastasia_CV_ATS.pdf" download="Gants_Anastasia_CV_ATS.pdf">Для ATS<span>PDF · 171 КБ · одна колонка</span></a></li>
+                    <li><a href="Gants_Anastasia_CV_ATS.docx" download="Gants_Anastasia_CV_ATS.docx">Для ATS<span>DOCX · 39 КБ · для Workday и др.</span></a></li>
+                </ul>
+            </div>
             <div class="profile-img-wrapper">
                 <img src="photo3.jpeg" alt="Фото" onerror="this.style.display='none'">
             </div>
@@ -245,5 +265,24 @@
         </main>
     </div>
 
+<script>
+    (function () {
+        var dl = document.querySelector('.dl');
+        if (!dl) return;
+        var btn = dl.querySelector('button');
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = dl.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+            dl.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { dl.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+        });
+    })();
+</script>
 </body>
 </html>
