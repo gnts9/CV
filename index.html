@@ -2,27 +2,32 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=1200, initial-scale=0.6, maximum-scale=2.0, user-scalable=yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Резюме — Анастасия Ганц</title>
+    <meta name="robots" content="noindex, nofollow">
     <link rel="icon" type="image/svg+xml" href="AAA.svg">
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
 <style>
-    /* ===== Меню «Скачать» ===== */
-    .dl{position:relative;display:inline-block;margin:0 0 12px;font:600 13px/1.2 Manrope,Inter,system-ui,sans-serif}
-    .dl>button{display:inline-flex;align-items:center;gap:.45em;border:1px solid #ffffff2e;border-radius:999px;background:#07856b;color:#fff;padding:8px 16px;font:inherit;cursor:pointer;box-shadow:0 4px 14px #0006}
-    .dl>button:hover,.dl>button:focus-visible{background:#0aa083;outline:none}
-    .dl>button .caret{font-size:9px;opacity:.8;transition:transform .16s ease}
-    .dl:hover>button .caret,.dl.open>button .caret{transform:rotate(180deg)}
-    .dl-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:40;min-width:232px;margin:0;padding:6px;list-style:none;background:rgba(19,27,24,.97);-webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%);border:1px solid #ffffff26;border-radius:12px;box-shadow:0 18px 40px #0000008c;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .16s ease,transform .16s ease,visibility .16s}
-    .dl-menu::before{content:"";position:absolute;top:-5px;left:22px;width:9px;height:9px;background:rgba(19,27,24,.97);border-left:1px solid #ffffff26;border-top:1px solid #ffffff26;transform:rotate(45deg);border-radius:2px 0 0 0}
-    .dl:hover .dl-menu,.dl:focus-within .dl-menu,.dl.open .dl-menu{opacity:1;visibility:visible;transform:none}
-    .dl-menu a{display:block;padding:8px 10px;border-radius:8px;color:#eaf4f0;text-decoration:none;font-weight:600;font-size:12.5px;line-height:1.25}
-    .dl-menu a span{display:block;margin-top:2px;color:#9fb8ae;font-size:10.5px;font-weight:500;letter-spacing:.2px}
-    .dl-menu a:hover,.dl-menu a:focus-visible{background:rgba(7,133,107,.92);color:#fff;outline:none}
-    .dl-menu a:hover span{color:#d9f2e9}
-    .dl-menu li+li{margin-top:2px}
+  /* ===== Меню «Скачать» ===== */
+  .dl{position:relative;display:inline-block;margin:0 0 12px;font:600 13px/1.2 Manrope,Inter,system-ui,sans-serif}
+  .dl>button{display:inline-flex;align-items:center;gap:.45em;border:1px solid #ffffff2e;border-radius:999px;background:#07856b;color:#fff;padding:8px 16px;font:inherit;cursor:pointer;box-shadow:0 4px 14px #0006}
+  .dl>button:hover,.dl>button:focus-visible{background:#0aa083;outline:none}
+  .dl>button .caret{font-size:9px;opacity:.8;transition:transform .16s ease}
+  .dl:hover>button .caret,.dl.open>button .caret{transform:rotate(180deg)}
+  .dl-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:40;min-width:232px;margin:0;padding:6px;list-style:none;background:rgba(19,27,24,.97);-webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%);border:1px solid #ffffff26;border-radius:12px;box-shadow:0 18px 40px #0000008c;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .16s ease,transform .16s ease,visibility .16s}
+  .dl-menu::before{content:"";position:absolute;top:-5px;left:22px;width:9px;height:9px;background:rgba(19,27,24,.97);border-left:1px solid #ffffff26;border-top:1px solid #ffffff26;transform:rotate(45deg);border-radius:2px 0 0 0}
+  .dl:hover .dl-menu,.dl:focus-within .dl-menu,.dl.open .dl-menu{opacity:1;visibility:visible;transform:none}
+  .dl-menu a{display:block;padding:8px 10px;border-radius:8px;color:#eaf4f0;text-decoration:none;font-weight:600;font-size:12.5px;line-height:1.25}
+  .dl-menu a span{display:block;margin-top:2px;color:#9fb8ae;font-size:10.5px;font-weight:500;letter-spacing:.2px}
+  .dl-menu a:hover,.dl-menu a:focus-visible{background:rgba(7,133,107,.92);color:#fff;outline:none}
+  .dl-menu a:hover span{color:#d9f2e9}
+  .dl-menu li+li{margin-top:2px}
+  @media (max-width:600px){.dl-menu{min-width:200px}}
 </style>
 </head>
 
@@ -40,6 +45,7 @@
                     <li><a href="Gants_Anastasia_CV_ATS.docx" download="Gants_Anastasia_CV_ATS.docx">Для ATS<span>DOCX · 39 КБ · для Workday и др.</span></a></li>
                 </ul>
             </div>
+
             <div class="profile-img-wrapper">
                 <img src="photo3.jpeg" alt="Фото" onerror="this.style.display='none'">
             </div>
@@ -50,31 +56,31 @@
             </div>
 
             <div class="contacts-container">
-                <div class="contact-group">
-                    <span>📱</span>
-                    <a href="tel:+79264571057" title="+7 (926) 457-10-57">Телефон</a>
-                </div>
-                <div class="contact-group">
-                    <span>🔗</span>
-                    <a href="https://t.me/gantsss" target="_blank" title="@gantsss">Телеграм</a>
-                </div>
-                <div class="contact-group">
-                    <span>📩</span>
-                    <a href="mailto:g_aanast@mail.ru" title="g_aanast@mail.ru">Почта</a>
-                </div>
-                <div class="contact-group">
-                    <svg class="setka-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="5" r="2.5"></circle>
-                        <circle cx="5" cy="19" r="2.5"></circle>
-                        <circle cx="19" cy="19" r="2.5"></circle>
-                        <line x1="12" y1="7.5" x2="5" y2="16.5"></line>
-                        <line x1="12" y1="7.5" x2="19" y2="16.5"></line>
-                        <line x1="7.5" y1="19" x2="16.5" y2="19"></line>
-                    </svg>
-                    <a href="https://setka.ru/users/019c4c59-99b8-73f1-a0b0-e34b3bd0fdbb" target="_blank" title="Профиль">Сетка</a>
-                </div>
-            </div>
+    <div class="contact-group">
+        <span class="ci-wrap"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.9l1.5 4-2 1.4a12.5 12.5 0 0 0 6.1 6.1l1.4-2 4 1.5v2.9a2 2 0 0 1-2.2 2A17.3 17.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span>
+        <a href="tel:+79264571057" title="+7 (926) 457-10-57">Телефон</a>
+    </div>
+    <div class="contact-group">
+        <span class="ci-wrap"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.5 3.2-9.2 18-2.1-7.4L3 11.6z"/></svg></span>
+        <a href="https://t.me/gantsss" target="_blank" title="@gantsss">Телеграм</a>
+    </div>
+    <div class="contact-group">
+        <span class="ci-wrap"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.8 7.2 8.2 5.6 8.2-5.6"/></svg></span>
+        <a href="mailto:g_aanast@mail.ru" title="g_aanast@mail.ru">Почта</a>
+    </div>
+    <div class="contact-group">
+        <svg class="setka-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="2.5"></circle>
+            <circle cx="5" cy="19" r="2.5"></circle>
+            <circle cx="19" cy="19" r="2.5"></circle>
+            <line x1="12" y1="7.5" x2="5" y2="16.5"></line>
+            <line x1="12" y1="7.5" x2="19" y2="16.5"></line>
+            <line x1="7.5" y1="19" x2="16.5" y2="19"></line>
+        </svg>
+        <a href="https://setka.ru/users/019c4c59-99b8-73f1-a0b0-e34b3bd0fdbb" target="_blank" title="Профиль">Сетка</a>
+    </div>
+</div>
 
             <div class="contact-address">
                 <span>📍</span>
@@ -86,7 +92,7 @@
                 <div class="about-content">
                     <p>Руководитель с опытом развития продуктовых портфелей в Telecom, IT и FMCG. Управляла выручкой более 3млрд ₽ год к году (YoY), GM, LTV и Retention. Отвечала за финансовые результаты департамента партнёрской экосистемы МегаФона.</p>
                     <p>Сильна в построении системных омниканальных сегментных стратегий, развитии каналов и масштабировании стратегий роста на основе data-driven подхода. Имею опыт развития структуры подразделений и трансформации процессов.</p>
-                    <p>Синергия продукта, маркетинга, аналитики и технологий — мой основной рычаг для системного роста коммерческой эффективности. Объединяю команды вокруг бизнес‑целей и принимаю решения через влияние на P&L. Умею находить баланс между прибылью компании и клиентской удовлетворенностью. Фокус — измеримый результат</p>
+                    <p>Синергия продукта, маркетинга, аналитики и технологий — мой основной рычаг для системного роста коммерческой эффективности. Объединяю команды вокруг бизнес‑целей и принимаю решения через влияние на P&amp;L. Умею находить баланс между прибылью компании и клиентской удовлетворенностью. Фокус — измеримый результат. В 2023–2025 — переподготовка по Data Science (МГТУ «СТАНКИН», диплом 2026).</p>
                  
                 </div>
             </div>
@@ -162,22 +168,22 @@
                 </div>
             </div>
         </aside>
-
+            
         <!-- ===== ПРАВАЯ КОЛОНКА ===== -->
         <main class="right-content">
 
             <!-- 1. Проектная деятельность -->
             <div class="experience-item">
                 <div class="exp-header">
-                    <span class="exp-company">Консалтинг</span>
-                    <span class="exp-period">Октябрь 2024 — по н.в</span>
+                    <span class="exp-company">Консалтинг · проектная работа</span>
+                    <span class="exp-period">Февраль 2025 — по н.в.</span>
                 </div>
-                <div class="exp-position">Развитие продукта, маркетинга, экосистемы</div>
+                <div class="exp-position">Независимый консультант: маркетплейсы и продуктовые MVP</div>
 
                 <ol class="num-list">
-                    <li>Развила MVP для e-commerce: сегмент, ценностное предложение, юнит-экономика, модель монетизации, первые продажи за один цикл;</li>
-                    <li>Разработала GTM: ниша, каналы, воронка, бюджет, прогноз revenue и payback на 6 месяцев; управление по CAC/LTV и когортам: отсекла сценарии с отрицательным вкладом в P&L до старта разработки;</li>
-                    <li>Усилила экспертизу в Data Science: ML/LLM (Python) - AI в продукте и маркетинге; ранжирование в каналах (транскрибация, модели склонности).</li>
+                    <li>Wildberries с партнёром-предпринимателем: консалтинг продавцов — выбор ниши, юнит-экономика, комиссия площадки (от 20% GV), план выхода с единичных продаж на стабильные.</li>
+                    <li>Пересчитала модели после роста комиссий и ужесточения входа для новичков в конце 2025: критерии запуска, точка безубыточности, отказ от нерентабельных ниш.</li>
+                    <li>MVP — аналог «Яндекс Книг» для Беларуси: концепция, ценностное предложение, монетизация, дорожная карта. Проект приостановлен решением команды.</li>
                 </ol>
             </div>
 
@@ -192,14 +198,12 @@
 
                 <div class="exp-sub-title">Результаты:</div>
                 <ol class="num-list">
-                    <li>Перераспределила бюджет в каналы с окупаемостью, затраты -20% без потери выручки;</li>
-                    <li>Трансформировала продажи, инкремент +100 млн ₽ (Робот vs ФОТ ТМ, EBITDA);</li>
-                    <li>Перестроила механики up-sell, cross-sell, down-sell (↑Revenue, GM, CR в оплату, Sales);</li>
-                    <li>Развила аналитику (КГ/ЦГ & бизнес-метрики), сценарии IVR, RTIM персонализации (AI);</li>
+                    <li>Перераспределила бюджет в каналы с окупаемостью, затраты -20% без потери выручки.</li>
+                    <li>Трансформировала продажи, инкремент +100 млн ₽ (Робот vs ФОТ ТМ, EBITDA).</li>
+                    <li>Перестроила механики up-sell, cross-sell, down-sell (↑Revenue, GM, CR в оплату, Sales).</li>
+                    <li>Развила аналитику (КГ/ЦГ &amp; бизнес-метрики), сценарии IVR, RTIM персонализации (AI).</li>
                     <li>Управляла матричными командами +50 человек и +100 проектами (RICE, HADI, Roadmap).</li>
                 </ol>
-
-        
             </div>
 
             <!-- 3. МегаФон -->
@@ -213,28 +217,28 @@
 
                 <div class="exp-sub-title">Результаты:</div>
                 <ol class="num-list">
-                    <li>+30% YoY выручки портфеля при GM &gt; 500 млн ₽;</li>
-                    <li>+150% CR, +50% AOV, +30% T2Paid, +20% WB, +15% LTV, +5% Retention;</li>
-                    <li>+500 000 пользователей в MVP-продукт за квартал;</li>
-                    <li>tNPS из отрицательного значения → +70% при росте Revenue;</li>
-                    <li>–50% затрат за счёт перехода в digital-каналы при росте DAU/MAU;</li>
+                    <li>+30% YoY выручки портфеля, GM &gt; 500 млн ₽.</li>
+                    <li>+150% CR, +50% AOV, +30% T2Paid, +20% WB, +15% LTV, +5% Retention.</li>
+                    <li>+500 000 пользователей в MVP-продукт за квартал.</li>
+                    <li>tNPS из отрицательного значения → +70% при росте Revenue.</li>
+                    <li>–50% затрат за счёт перехода в digital-каналы при росте DAU/MAU.</li>
                     <li>+млн ₽ выручки с нуля: VKCombo, ЯндексПлюс, МегаФонПлюс.</li>
                 </ol>
 
                 <div class="exp-sub-title">Управление и стратегия:</div>
                 <ol class="num-list">
-                    <li>Управляла портфелем +50 партнёров различных категорий: START, ИВИ, Викторины, Ozon, Kids360, Х5, др.;</li>
-                    <li>Организовала команды: +7 сотрудников, 150+ в матрице (Agile, KPI, ИПР, развитие);</li>
-                    <li>Внедряла проекты и механики: бандлы с кредитными и телеком услугами, лояльность, миграции (McKinsey, репрайсы, opt-out/in, МегаСилы);</li>
+                    <li>Развила портфель 50+ партнёров различных категорий (&gt;3000 ID и ЦМК в мес): START, ИВИ, Викторины, Ozon, Kids360, Х5, др.</li>
+                    <li>Организовала команды: 7+ сотрудников, 150+ в матрице (Agile, KPI, ИПР, развитие).</li>
+                    <li>Внедряла проекты и механики: бандлы с кредитными и телеком услугами, лояльность, миграции (McKinsey, репрайсы, opt-out/in, МегаСилы).</li>
                     <li>
                         Управляла эффективностью и HADI-циклами от идеи до результатов, контроль на 360°:
                         <ul class="dash-list">
-                            <li>анализ рынка и ЦА, когортный анализ (P&amp;L, CPA); ЦМК, план-факт-прогноз;</li>
-                            <li>бюджетирование, лидогенерация, управление ожиданиями и результатом;</li>
-                            <li>УТП, контент, скрипты и медиаплан, CJM, CX, UX/UI, КП; A/B-тесты → Scale;</li>
-                            <li>матрицы ЖЦК: привлечение, онбординг, вовлечение, удержание, реактивация;</li>
-                            <li>оценка рисков; бизнес-логика; персонализация; воронки продвижения;</li>
-                            <li>Идея → MVP → Full; автоматизация CRM; CustDev, JTBD; подрядчики;</li>
+                            <li>анализ рынка и ЦА, когортный анализ (P&amp;L, CPA); ЦМК, план-факт-прогноз.</li>
+                            <li>бюджетирование, лидогенерация, управление ожиданиями и результатом.</li>
+                            <li>УТП, контент, скрипты и медиаплан, CJM, CX, UX/UI, КП; A/B-тесты → Scale.</li>
+                            <li>матрицы ЖЦК: привлечение, онбординг, вовлечение, удержание, реактивация.</li>
+                            <li>оценка рисков; бизнес-логика; персонализация; воронки продвижения.</li>
+                            <li>Идея → MVP → Full; автоматизация CRM; CustDev, JTBD; подрядчики.</li>
                             <li>экосистемность и рост потенциала продукта, сегмента, канала, аналитики.</li>
                         </ul>
                     </li>
@@ -252,37 +256,36 @@
                 <p class="exp-description">Управляла финансовой эффективностью продуктовых категорий одной из стран:</p>
 
                 <ol class="num-list">
-                    <li>Оборот &gt; 1 млрд ₽ при росте GM категорий +10%(GAAP: S&amp;OP, P&amp;L);</li>
-                    <li>Управляла бюджетом 70 млн₽ в разрезе: статей затрат, продуктовой матрицы и каналов ;</li>
-                    <li>Автоматизировала процессы ручной смежной отчётности (–20% трудозатрат);</li>
-                    <li>Разрабатывала модели для управления портфелем и GM категорий (калькуляторы);</li>
-                    <li>Формировала политику коммерческих расходов по клиентским сделкам;</li>
+                    <li>Оборот &gt; 1 млрд ₽ при росте GM категорий +10%(GAAP: S&amp;OP, P&amp;L).</li>
+                    <li>Контролировала бюджет 70 млн₽ в разрезе: статей затрат, продуктовой матрицы, каналов и клиентов (GAAP: S&amp;OP, P&amp;L).</li>
+                    <li>Автоматизировала процессы ручной смежной отчётности (–20% трудозатрат).</li>
+                    <li>Разрабатывала модели для управления портфелем и GM категорий (калькуляторы).</li>
+                    <li>Формировала политику коммерческих расходов по клиентским сделкам.</li>
                     <li>Обучала команды продаж, маркетинга и стажеров.</li>
                 </ol>
-
-                
             </div>
         </main>
     </div>
 
+    <script src="mobile.js"></script>
 <script>
-    (function () {
-        var dl = document.querySelector('.dl');
-        if (!dl) return;
-        var btn = dl.querySelector('button');
-        btn.addEventListener('click', function (e) {
-            e.stopPropagation();
-            var open = dl.classList.toggle('open');
-            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        });
-        document.addEventListener('click', function () {
-            dl.classList.remove('open');
-            btn.setAttribute('aria-expanded', 'false');
-        });
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape') { dl.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-        });
-    })();
+  (function () {
+      var dl = document.querySelector('.dl');
+      if (!dl) return;
+      var btn = dl.querySelector('button');
+      btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var open = dl.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function () {
+          dl.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+      });
+      document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') { dl.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+      });
+  })();
 </script>
 </body>
 </html>
