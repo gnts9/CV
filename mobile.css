@@ -345,7 +345,7 @@
 }
 
 /* мягче перепад тёмное/светлое, без градиента */
-:root { --bg-dark-soft: #262223; --bg-light-soft: #e7e9e3; --card-soft: #E9ECE5; }
+:root { --bg-dark-soft: #262223; --bg-light-soft: #e7e9e3; --card-soft: ##E8E1D4; }
 
 body { background: var(--bg-dark-soft); }
 .left-sidebar { background-color: var(--bg-dark-soft); }
