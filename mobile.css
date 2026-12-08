@@ -344,3 +344,10 @@
   justify-content: center;
 }
 
+/* мягче перепад тёмное/светлое, без градиента */
+:root { --bg-dark-soft: #2a2627; --bg-light-soft: #dde0d9; --card-soft: #eceee8; }
+
+body { background: var(--bg-dark-soft); }
+.left-sidebar { background-color: var(--bg-dark-soft); }
+.right-content { background-color: var(--bg-light-soft); }
+.experience-item { background: var(--card-soft); }
