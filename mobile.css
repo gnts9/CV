@@ -344,16 +344,13 @@
   justify-content: center;
 }
 
-/* ===== мягче перепад тёмное/светлое ===== */
-:root { --bg-dark-soft: #201d1e; --bg-light-soft: #e7e9e3; --card-soft: #f4f5f1; }
-
-body { background: var(--bg-dark-soft); }
-.left-sidebar { background-color: var(--bg-dark-soft); }
-.right-content { background-color: var(--bg-light-soft); }
-.experience-item { background: var(--card-soft); }
-
+/* мягкий переход на стыке: длинный градиент из тёмного в светлый */
 @media (max-width: 600px) {
   .right-content {
-    background-image: linear-gradient(180deg, #201d1e 0, rgba(231, 233, 227, 0) 46px);
+    background-color: var(--bg-light-soft);
+    background-image: linear-gradient(180deg,
+      #201d1e 0,
+      rgba(201, 203, 197, 0.55) 34px,
+      rgba(231, 233, 227, 0) 110px);
   }
 }
