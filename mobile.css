@@ -344,10 +344,20 @@
   justify-content: center;
 }
 
-/* мягче перепад тёмное/светлое, без градиента */
-:root { --bg-dark-soft: #262223; --bg-light-soft: #e7e9e3; --card-soft: ##E8E1D4; }
+/* ===== палитра «старая бумага» ===== */
+:root {
+  --bg-dark-soft: #2a2422;
+  --bg-light-soft: #ebe3d2;
+  --card-soft: #f7f1e4;
+}
 
 body { background: var(--bg-dark-soft); }
 .left-sidebar { background-color: var(--bg-dark-soft); }
 .right-content { background-color: var(--bg-light-soft); }
-.experience-item { background: var(--card-soft); }
+.experience-item {
+  background: var(--card-soft);
+  border-color: #ded2bb;
+  box-shadow: 0 1px 2px rgba(60, 45, 30, 0.06);
+}
+.exp-period, .date { color: #7a6a56 !important; }
+.edu-desc, .contact-address { color: #8a8175; }
