@@ -334,3 +334,12 @@
   stroke: currentColor; opacity: 0.85;
   display: block; flex-shrink: 0;
 }
+/* текст по центру плашек, даже когда они растянуты */
+.left-sidebar .skill-tag,
+.left-sidebar .skills-container span,
+.skills-grid .skill-tag {
+  text-align: center !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
