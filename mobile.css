@@ -7,16 +7,16 @@
 
   html, body {
     height: 100%;
-    overflow: hidden;           /* страница не растягивается */
+    overflow: hidden;
     overscroll-behavior: none;
-    background: #141112;        /* фон = левая колонка, чтобы не было белой пустоты */
+    background: #141112;
   }
 
   .resume-container {
-    min-width: 0;               /* было 800px — из-за этого ломалось */
+    min-width: 0;
     width: 100%;
     max-width: 100%;
-    height: 100dvh;             /* dvh, а не vh: учитывает адресную строку */
+    height: 100dvh;
     max-height: 100dvh;
     margin: 0;
     border-radius: 0;
@@ -28,7 +28,7 @@
   .resume-container > .right-content {
     height: 100%;
     max-height: 100%;
-    min-height: 0;              /* критично для flex-скролла */
+    min-height: 0;
     overflow-y: auto;
     overflow-x: hidden;
     overscroll-behavior: contain;
@@ -53,31 +53,16 @@
     border-radius: 0;
   }
 
-  /* --- масштаб текста: zoom на внутреннем слое.
-     Слой не является скролл-контейнером, поэтому высота
-     колонок не меняется — меняется только размер текста. --- */
   .zoom-layer {
     zoom: var(--z, 1);
   }
 
-  /* --- типографика под узкую колонку --- */
   .left-sidebar, .left-sidebar *, .right-content, .right-content * {
-    text-align: left !important;      /* justify даёт рваные пробелы */
+    text-align: left !important;
   }
   .name-title h1 { font-size: 1.15rem; line-height: 1.15; }
   .name-title h2 { font-size: 0.78rem; line-height: 1.25; }
   .profile-img-wrapper { width: 72px; height: 72px; margin-bottom: 0.5rem; }
-
-  /* кнопка «Скачать PDF»: в узкой колонке — мелкая плашка по центру */
-  .cv-download {
-    width: 100%;
-    max-width: 100%;
-    justify-content: center;
-    gap: 0.3rem;
-    padding: 0.3rem 0.5rem;
-    font-size: 0.7rem;
-    box-shadow: none;
-  }
 
   .exp-company { font-size: 0.9rem; white-space: normal !important; }
   .exp-period  { font-size: 0.7rem; white-space: normal !important; opacity: 0.9; }
@@ -97,7 +82,6 @@
   .skills-container span, .skill-tag { font-size: 0.68rem; }
   .num-list, .dash-list { padding-left: 1.1rem; }
 
-  /* контакты: иконка и текст в одну строку, без «прыжков» базового line-height:0 */
   .contacts-container {
     flex-direction: column;
     flex-wrap: nowrap;
@@ -115,7 +99,6 @@
   .contact-group img, .contact-group svg, .setka-icon { width: 1rem; height: 1rem; }
   .contact-address { font-size: 0.72rem; line-height: 1.3; text-align: left; justify-content: flex-start; }
 
-  /* --- панель управления --- */
   .mz-bar {
     position: fixed;
     left: 0; right: 0; bottom: 0;
@@ -158,14 +141,8 @@
 
 /* ============================================================
    ТЕЛЕФОН · одна колонка (≤600px)
-   Две колонки на экране 390px оставляют ~190px на текст: переносы
-   через строку, кегль 11–12px. Здесь страница снова течёт сверху
-   вниз — как обычный документ, который читают одним пальцем.
-   Блок стоит последним, поэтому перекрывает правила ≤900px.
    ============================================================ */
 @media (max-width: 600px) {
-
-  /* ===== Компактный телефон: одна колонка, весь CV ≈ 2 экрана ===== */
 
   html, body {
     height: auto;
@@ -199,10 +176,9 @@
     z-index: auto;
   }
 
-  .resume-container > .left-sidebar { padding: 8px 8px 0; gap: 0.25rem; }
+  .resume-container > .left-sidebar { padding: calc(6px + env(safe-area-inset-top)) 8px 0; gap: 0.25rem; }
   .right-content { padding: 6px 9px calc(52px + env(safe-area-inset-bottom)); }
 
-  /* --- шапка --- */
   .dl { margin: 0 0 8px; }
   .dl > button { padding: 6px 13px; font-size: 11.5px; }
   .dl-menu { min-width: 196px; }
@@ -226,7 +202,6 @@
   .contact-group img, .contact-group svg, .setka-icon { width: 10px; height: 10px; }
   .contact-address { font-size: 9px; line-height: 1.2; justify-content: center; text-align: center; padding-bottom: 4px; margin-bottom: 2px; }
 
-  /* --- секции --- */
   .section-header, .sidebar-section h3 {
     font-size: 10.8px;
     letter-spacing: 0.5px;
@@ -239,7 +214,6 @@
   .edu-header { font-size: 11.2px; line-height: 1.25; margin: 0; }
   .edu-desc { font-size: 10.4px; line-height: 1.24; }
 
-  /* языки — одной строкой, без плашек */
   .languages-list {
     flex-direction: row;
     flex-wrap: wrap;
@@ -256,13 +230,11 @@
     width: auto;
   }
 
-  /* --- навыки: плашки заполняют строку целиком --- */
-  /* плашки: заполняют строку целиком, последняя строка тоже тянется */
   .skills-grid, .skills-container {
     display: flex;
     flex-wrap: wrap;
     gap: 4px;
-    justify-content: flex-start;
+    justify-content: space-between;
   }
   .skill-tag, .skills-container span {
     flex: 1 0 auto;
@@ -273,10 +245,8 @@
     border-radius: 5px;
     white-space: nowrap;
   }
-  /* на телефоне ключевые навыки идут первыми, остальные — по мере места */
   .skill-tag.hi { order: -1; }
 
-  /* текст по ширине, без переносов (как в блоках опыта на десктопе) */
   .about-content p,
   .exp-description,
   .num-list li,
@@ -289,7 +259,6 @@
     overflow-wrap: break-word;
   }
 
-  /* --- опыт --- */
   .experience-item {
     padding: 6px 7px;
     margin: 0 0 4px;
@@ -317,23 +286,24 @@
   .dash-list { margin-top: 2px; }
   .dash-list li { font-size: 10.6px !important; }
 
-  /* --- нижняя панель --- */
   .mz-bar button[data-a="sync"] { display: none; }
   .mz-bar { padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); gap: 5px; font-size: 11px; }
   .mz-bar button { min-width: 36px; height: 30px; font-size: 13px; }
 }
 
-/* ===== цвет акцентов в тёмной колонке ===== */
+/* ===== акценты в тёмной колонке (и на вебе тоже) ===== */
 .left-sidebar .name-title h2 { color: #7fd6b8; }
 .left-sidebar .contact-group a { color: #9be6c8; }
 .left-sidebar .contact-group a:hover { color: #ffffff; }
 .left-sidebar .contact-address { color: #b9c6c0; }
+
 .contact-group .ci-wrap { display: inline-flex; align-items: center; }
 .contact-group svg.ci {
   width: 1.05em; height: 1.05em;
   stroke: currentColor; opacity: 0.85;
   display: block; flex-shrink: 0;
 }
+
 /* текст по центру плашек, даже когда они растянуты */
 .left-sidebar .skill-tag,
 .left-sidebar .skills-container span,
@@ -344,8 +314,7 @@
   justify-content: center;
 }
 
-
-/* ===== палитра только для телефона и планшета (десктоп не трогаем) ===== */
+/* ===== палитра ТОЛЬКО для телефона и планшета ===== */
 :root { --bg-dark-soft: #262223; --bg-light-soft: #efede6; --card-soft: #f9f8f3; }
 
 @media (max-width: 900px) {
@@ -358,5 +327,4 @@
     box-shadow: 0 1px 2px rgba(20, 30, 25, 0.07);
   }
   .exp-period, .date { color: #7a736a !important; }
-  .edu-desc, .contact-address { color: #8a8175; }
 }
