@@ -328,3 +328,9 @@
   }
   .exp-period, .date { color: #7a736a !important; }
 }
+/* ===== телефон: вид на 120% становится базой 100% ===== */
+@media (max-width: 600px) {
+  .zoom-layer {
+    zoom: calc(var(--z, 1) * 1.2);
+  }
+}
